@@ -1,3 +1,4 @@
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Dottolucs&color=d05e88&style=flat-square&label=Subjects)
 <p align="center"> <img width="500px" src="https://file.garden/Z2azQBUlakNoNbak/knebby/130830865_Z347lmvdV4Uz1ra.png"> </p>
 <p align="center"> hewo everypon.y.   </p>
 <p align="center"> <img src="https://file.garden/Z2azQBUlakNoNbak/misc/notebook.gif">
