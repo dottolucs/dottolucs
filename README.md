@@ -3,5 +3,5 @@
 <p align="center"> <img src="https://file.garden/Z2azQBUlakNoNbak/misc/notebook.gif">
 <a href="https://dottolucs.carrd.co/
 ">carrd</a> ꨄ︎ <a href="https://toyhou.se/webttorepaws">toyhouse</a> ₍U •́ .̫ •̀ U₎ ‎ ‎ </p>
-
+<p align="center">  i block/hide Really freely, dont take it personally... Ok..  </p>
 <p align="center"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/KNELLSTAMP.png"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/WEBBYSTAMP.png">
