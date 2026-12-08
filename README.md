@@ -7,5 +7,3 @@
 <p align="center">  i block/hide Really freely, dont take it personally... Ok..  </p>
 <p align="center"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/KNELLSTAMP.png"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/WEBBYSTAMP.png">
 
-<p align="center">
-$\textcolor{#c2f1e3}{\textsf{poop}} </p>
