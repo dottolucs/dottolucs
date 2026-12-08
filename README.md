@@ -8,4 +8,4 @@
 <p align="center"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/KNELLSTAMP.png"> <img src="https://file.garden/Z2azQBUlakNoNbak/knebby/WEBBYSTAMP.png">
 
 <p align="center">
-$\textcolor{#c2f1e3}{\textsf{poop}}\textcolor{#c2f1e3}{\textsf{in progress}}$ </p>
+$\textcolor{#c2f1e3}{\textsf{poop}} </p>
